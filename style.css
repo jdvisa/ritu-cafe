@@ -1,0 +1,103 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: #f5f3ef;
+    text-align: center;
+}
+
+header {
+    background: #3b2a1f;
+    color: white;
+    padding: 30px;
+}
+
+.producto {
+    margin-top: 30px;
+}
+
+img {
+    width: 300px;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+    transition: transform 0.3s;
+}
+
+img:hover {
+    transform: scale(1.05);
+}
+
+button {
+    margin: 10px;
+    padding: 12px 20px;
+    border: none;
+    background: #8b5e34;
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button:hover {
+    background: #5c3c21;
+}
+
+.detalle {
+    margin-top: 20px;
+    font-size: 18px;
+    background: white;
+    padding: 20px;
+    width: 60%;
+    margin-left: auto;
+    margin-right: auto;
+    border-radius: 10px;
+}
+@media (max-width: 768px) {
+
+    img {
+        width: 90%;
+    }
+
+    .detalle {
+        width: 90%;
+        font-size: 16px;
+    }
+
+    button {
+        width: 80%;
+        margin: 8px auto;
+        display: block;
+    }
+
+    header h1 {
+        font-size: 24px;
+    }
+}
+body {
+    animation: fadeIn 1.2s ease-in;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+.whatsapp {
+    display: inline-block;
+    margin: 30px;
+    padding: 15px 25px;
+    background: #25D366;
+    color: white;
+    text-decoration: none;
+    border-radius: 10px;
+    font-size: 18px;
+    transition: 0.3s;
+}
+
+.whatsapp:hover {
+    background: #1ebe5d;
+}
